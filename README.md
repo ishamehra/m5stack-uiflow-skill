@@ -74,7 +74,7 @@ Auto-run uses raw REPL which redirects stdout away from USB serial. The skill ex
 
 ## Built From Real Hardware Debugging
 
-This skill was built from months of hands-on development with M5Stack devices in the [Microsteps](https://github.com/ishamehra/jump-start) project — a routine coaching app with a hardware companion tile. Every pattern and gotcha comes from real bugs encountered and solved.
+This skill was built from hands-on development with M5Stack devices in the [Microsteps](https://github.com/ishamehra/microsteps) project — a routine coaching app with a hardware companion tile. Every pattern and gotcha comes from real bugs encountered and solved.
 
 ## License
 
